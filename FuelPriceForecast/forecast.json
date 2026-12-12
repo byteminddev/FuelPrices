@@ -1,9 +1,9 @@
 {
-  "weekRange": "7 a 13 de dezembro",
-  "gasoleoTrend": "up",
-  "gasoleoValue": "+ 1,5 cêntimos",
-  "gasolinaTrend": "up",
-  "gasolinaValue": "+ 4 cêntimos",
-  "sourceUrl": "https://www.acp.pt/o-clube/revista-acp/atualidade/detalhe/preco-dos-combustiveis-na-proxima-semana--7-a-13-de-dezembro",
-  "fetchedAt": "2026-12-05T19:54:38.382Z"
+  "weekRange": "14 a 20 de dezembro",
+  "gasoleoTrend": "down",
+  "gasoleoValue": "- 8 cêntimos",
+  "gasolinaTrend": "down",
+  "gasolinaValue": "- 1,5 cêntimos",
+  "sourceUrl": "https://www.acp.pt/o-clube/revista-acp/atualidade/detalhe/preco-dos-combustiveis-na-proxima-semana--14-a-20-de-dezembro",
+  "fetchedAt": "2026-12-12T05:11:22.355Z"
 }
